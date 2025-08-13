@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      background-color: greenyellow;
+      font-family: Arial;
+    }
+
+    a {
+      display: block;
+      padding: 10px;
+      color: green;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    a:hover {
+      background-color: lightgreen;
+    }
+  </style>
+</head>
+<body>
+  <a href="home.html" target="mainFrame">Home</a>
+  <a href="about.html" target="mainFrame">About</a>
+  <a href="contact.html" target="mainFrame">Contact</a>
+  <a href="buy.html" target="mainFrame">Buy</a>
+</body>
+</html>

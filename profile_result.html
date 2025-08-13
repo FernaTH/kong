@@ -1,0 +1,33 @@
+<!-- profile_result.html -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Info</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(to right, #28a745, #f1c40f);
+      padding: 20px;
+    }
+    h2 {
+      color: black;
+    }
+    p {
+      margin: 8px 0;
+    }
+  </style>
+</head>
+<body>
+  <h2>Saved Profile</h2>
+  <p><strong>Name:</strong> <span id="savedName"></span></p>
+  <p><strong>Email:</strong> <span id="savedEmail"></span></p>
+  <p><strong>Address:</strong> <span id="savedAddress"></span></p>
+
+  <script>
+    document.getElementById("savedName").textContent = localStorage.getItem("userName") || "Guest";
+    document.getElementById("savedEmail").textContent = localStorage.getItem("userEmail") || "No email";
+    document.getElementById("savedAddress").textContent = localStorage.getItem("userAddress") || "No address saved";
+  </script>
+</body>
+</html>

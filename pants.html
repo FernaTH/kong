@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nike Shop</title>
+    <style>
+        body {
+            background-color: black;
+            color: green;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+        .product {
+            border: 2px solid green;
+            padding: 20px;
+            margin: 20px;
+        }
+        .product img {
+            width: 150px;
+            height: 150px;
+        }
+        .buy-button {
+            padding: 10px 20px;
+            background-color: green;
+            border: none;
+            color: black;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        #backup {
+            margin-top: 30px;
+            border-top: 2px solid green;
+            padding-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Welcome to Nike Shop</h1>
+
+    <div class="product">
+        <h2>Pants</h2>
+        <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\pants1.jpg" alt="Pants">
+        <p>₱600</p>
+        <button class="buy-button" onclick="backupPurchase('Pants', 600)">Buy</button>
+    </div>
+
+    <div class="product">
+        <h2>Pants</h2>
+        <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\pants2.jpg" alt="Pants">
+        <p>₱600</p>
+        <button class="buy-button" onclick="backupPurchase('Pants', 600)">Buy</button>
+    </div>
+
+    <div class="product">
+        <h2>Pants</h2>
+        <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\pants3.jpg" alt="Pants">
+        <p>₱600</p>
+        <button class="buy-button" onclick="backupPurchase('Pants', 600)">Buy</button>
+    </div>
+
+    <div class="product">
+        <h2>Pants</h2>
+        <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\pants4.jpg" alt="Pants">
+        <p>₱600</p>
+        <button class="buy-button" onclick="backupPurchase('Pants', 600)">Buy</button>
+    </div>
+
+    <div class="product">
+        <h2>Pants</h2>
+        <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\pants5.jpg" alt="Pants">
+        <p>₱600</p>
+        <button class="buy-button" onclick="backupPurchase('Pants', 600)">Buy</button>
+    </div>
+
+    <div id="backup">
+        <h2>Backup Purchases</h2>
+        <ul id="backupList"></ul>
+    </div>
+
+    <script>
+        function backupPurchase(item, price) {
+            const list = document.getElementById("backupList");
+            const entry = document.createElement("li");
+            entry.textContent = `Purchased: ${item} - ₱${price}`;
+            list.appendChild(entry);
+        }
+    </script>
+<a href="buy.html" target="mainFrame"><h3>BACK</h3></a>
+
+</body>
+</html>
+

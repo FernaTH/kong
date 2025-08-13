@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, green, yellow);
+      color: #333;
+      padding: 20px;
+    }
+
+    .contact-container {
+      max-width: 600px;
+      margin: auto;
+      background: lightgreen;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    h2 {
+      color: black;
+    }
+
+    .contact-info {
+      text-align: left;
+      margin-top: 20px;
+    }
+
+    .contact-info b {
+      display: inline-block;
+      width: 120px;
+    }
+
+    .socials {
+      margin-top: 15px;
+      text-align: left;
+    }
+
+    .socials a {
+      display: inline-block;
+      margin-right: 10px;
+      text-decoration: none;
+      color: BLACK;
+      font-weight: bold;
+    }
+
+    .socials a:hover {
+      color: BLACK;
+    }
+
+    .image-row {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 20px;
+    }
+
+    .image-row img {
+      width: 96px;
+      height: 96px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 2px solid BLACK;
+    }
+
+    .fb-container {
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+  <div class="contact-container">
+    <h2>Contact Me</h2>
+    <p>If you would like to get in touch, feel free to use any of the contact details below. I'm open for suggestions, collaborations, or simply to chat!</p>
+
+    <div class="contact-info">
+      <p><b>Email:</b> fernanestela15@gmail.com</p>
+      <p><b>Phone:</b> +63 953 753 4024</p>
+      <p><b>Address:</b> Burgos, Isabela</p>
+    </div>
+
+    <div class="socials">
+      <p><b>Follow me on:</b></p>
+      <a href="https://www.facebook.com/fernan.estela.7/" target="_blank">Facebook
+      <img src="https://cdn-icons-png.flaticon.com/24/733/733547.png" alt="facebook" width="20"></a>
+      <a href="https://www.instagram.com/fernan.estela.7/" target="_blank">Instagram
+      <img src="https://cdn-icons-png.flaticon.com/24/733/733558.png" alt="Instagram" width="20"></a>
+      <a href="https://www.tiktok.com/@fernan.estela?lang=en" target="_blank">Tiktok
+      <img src="https://cdn-icons-png.flaticon.com/24/3046/3046121.png" alt="TikTok" width="20"></a>
+</div>
+
+    <!-- ✅ Picture row under socials -->
+    <div class="image-row">
+      <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\letrangN.jpg" alt="Social Preview 1">
+      <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\letrangI.jpg" alt="Social Preview 2">
+      <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\letrangK.jpg" alt="Social Preview 3">
+      <img src="C:\Users\Samsung\OneDrive\Pictures\n&f\letrangE.jpg" alt="Social Preview 4">
+    </div>
+
+    <!-- ✅ Facebook Page Plugin Embed -->
+    <div class="fb-container">
+      <div id="fb-root"></div>
+      <script async defer crossorigin="anonymous"
+        src="https://connect.facebook.net/en_US/sdk.js#xfbml=1&version=v18.0"
+        nonce="ABC123">
+      </script>
+
+      <div class="fb-page"
+        data-href="https://www.facebook.com/fernan.estela.7/"
+        data-tabs="timeline"
+        data-width="500"
+        data-height=""
+        data-small-header="false"
+        data-adapt-container-width="true"
+        data-hide-cover="false"
+        data-show-facepile="true">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

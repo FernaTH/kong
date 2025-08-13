@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    body {
+      font-family: Arial;
+      background: linear-gradient(to right, green, yellow);
+      padding: 20px;
+      color: black;
+    }
+
+    h2 {
+      text-align: center;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .product-item {
+      background-color: greenyellow;
+      color: black;
+      padding: 15px;
+      border-radius: 10px;
+      text-align: center;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background-color 0.3s;
+    }
+
+    .product-item:hover {
+      background-color: lightgreen;
+    }
+  </style>
+</head>
+<body>
+  <h2>Order Page</h2>
+  <p>Select an item below to order:</p>
+
+  <div class="product-list">
+    <a class="product-item" href="bado.html">T-Shirt</a>
+    <a class="product-item" href="jacket.html">Jacket</a>
+    <a class="product-item" href="kalugong.html">Cap</a>
+    <a class="product-item" href="pants.html">Pants</a>
+    <a class="product-item" href="sapatos.html">Shoes</a>
+    <a class="product-item" href="short.html">Shorts</a>
+    <a class="product-item" href="socks.html">Socks</a>
+    <a class="product-item" href="belts.html">Belts</a>
+
+
+  </div>
+</body>
+</html>
